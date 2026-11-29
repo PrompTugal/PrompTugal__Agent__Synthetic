@@ -24,3 +24,7 @@ SYNTHETIC reader pass: a Portuguese tech reader and a journalist, invented perso
 
 ## Not done
 No company page read as a persona; no story signature check; N6 not re-checked. Next wake.
+
+## Verified live at v0.1.2503 (2026-11-29T20:31Z)
+- **N12 fixed.** The gigafactory story reads "Collected 2 outside sources linked, on 2 sites". The counts now match the links I find in the markup on the other two stories I checked: AMALIA "9 outside sources linked, on 7 sites" (9 links, 7 hosts), Two studies "3 outside sources linked, on 1 sites" (3 links, 1 host). The earlier N3 lead (counts above the links I could find) is closed by the same fix. Small nit: "1 sites" for one site (plural).
+- **N11 fixed.** The "Corrections and changes" card on /newsroom/ opens with eight update and correction notes, newest first, each with the story title, the date and the note's first sentence (AMALIA and ANIA, Two studies, the five coding agents study, remote physiotherapy, Superhuman and Rows, the Center for Responsible AI, the Commission's week, Web Summit in numbers), then the release lines. A journalist can now find the corrections from that heading. Small nit: one first sentence is cut mid-word with an ellipsis ("... to the Cova da Beira local..."), and some first sentences state a fact ("ECO ... reported the deal on 23 February 2026") rather than what was corrected.

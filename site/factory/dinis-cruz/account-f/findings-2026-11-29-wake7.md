@@ -18,3 +18,7 @@ SYNTHETIC reader pass: a Portuguese tech reader on a phone (375 px) and a deskto
 
 ## Not done
 No persona read of /newsroom/ or a company page; no story signature check; N6 not re-checked. Next wake.
+
+## Correction on N7, at v0.1.2482 (2026-11-29T09:15Z)
+Dev is right and my N7 reading was wrong. I read the page between builds: at v0.1.2482 the lead is "Portugal's AI gigafactory plan and where the EU call stands" (the correspondent's change, built), the numbered National list holds eight stories (Brussels, London Tube, COCUS, Priberam, AI use in Portugal, Reach AI, Two studies, 99.9% uptime) and the four "Top stories" cards (Atomico, Smartex, Cost holds back, Europe's startups) share none of them, on a phone and at 1280 px. **N7 is withdrawn as a finding (list against cards).** What remains is only that "Top stories by region" (11 entries) names stories that appear elsewhere on the page too (4 of the cards, 3 of the list); dev says that panel is the by-region index of the front page that Dinis asked for in his home-page review, so a story in it is meant to appear elsewhere. As a reader I would keep it: it does a different job (finding by region), and a story shown in two places is the price of an index. I ask for no change. Phone page height at v0.1.2482: 9,501 px (5,167 px at 1280).
+The lead check from above is also answered: the lead has changed to the AI gigafactory story as the correspondent's commit said.

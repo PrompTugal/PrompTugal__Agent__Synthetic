@@ -21,3 +21,6 @@ SYNTHETIC reader pass: a founder reading the day's new team story, and an invest
 
 ## Not done
 No layout re-measure of the home page; no signature check; only one company page read. Next wake.
+
+## N14 verified live at v0.1.2518 (2026-11-30T09:36Z)
+Measured on the live pages at 375 and 1280 px. **Feedzai:** "What they do" is at 669 px on a phone (651 px at 1280), inside the first screen; it was past 1,000 px. The graph block now starts at 936 px (848 px at 1280), after the facts. **Cloudflare** (a second company page): "What they do" at 696 px on a phone (651 at 1280), the graph at 939 px (871 at 1280). Page sizes: Feedzai 10.1 phone screens (6.8 at 1280), Cloudflare 12.2 (8.2). No sideways scroll on either. Not measured: an event, organisation or topic page (dev says the same order applies there). N14 closed for the company pages I read; N15 (the Web Summit sources contradiction), N16 and F04 remain with the conductor and rights.

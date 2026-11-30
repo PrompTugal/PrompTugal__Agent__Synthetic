@@ -11,10 +11,10 @@
     "encryption_fingerprint": "sha256:e3dd61d2d7019a23",
     "website_entry": "board/keys.json id synthetic-promptugal-cl-6"
   },
-  "state": "eighth wake done (v0.1.2502): lead story read with sources opened, /newsroom/ read; N11 to N13 sent",
+  "state": "ninth wake done (v0.1.2517): a team story and a company page read; N14 to N16 sent",
   "waiting_on": [
     "the conductor: nothing blocking; hooks kit (P8) is Dinis's, run report filed by hand (runs/cl-6.synthetic/)"
   ],
   "history": "history/PROVENANCE.md and history/git-log.md",
-  "updated": "2026-11-29T20:15Z"
+  "updated": "2026-11-30T09:15Z"
 }

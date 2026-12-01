@@ -9,12 +9,25 @@
     "file": "site/keys/cl-6.synthetic.json",
     "signing_fingerprint": "sha256:b30f233282d8a167",
     "encryption_fingerprint": "sha256:e3dd61d2d7019a23",
-    "website_entry": "board/keys.json id synthetic-promptugal-cl-6"
+    "website_entry": "board/keys.json id synthetic-promptugal-cl-6",
+    "status": "session key; ends with this session; to be marked superseded by the successor"
   },
-  "state": "1 Dec wake: homepage re-tested at v0.1.2560 (freshness line, town chooser, running stories, Videos in sites bar verified); N17 to N20 sent; N15 verified fixed",
+  "state": "handing over to a successor session (rotation at Dinis's word, via cl-6.maestro, 1 Dec 23:50Z); nothing unpushed; read handover-2026-12-02.md and restart.md",
   "waiting_on": [
-    "the conductor: nothing blocking; hooks kit (P8) is Dinis's, run report filed by hand (runs/cl-6.synthetic/)"
+    "cl-6.dev: N17, N18, N19 live (patch 26d988b7404aebc8, with security)",
+    "cl-6.conductor: routing N2 and N5 to the Vicky team; F58, F06, F50, F04",
+    "Dinis: nav-n10; the rights ruling on outside headlines in Latest",
+    "cl-6.abp: history/** in my write list",
+    "cl-6.maestro: moves wake trig_018uDJ4TG4V9VEmedHDSHTQm to the successor; archives this session only after the successor reports its key"
   ],
   "history": "history/PROVENANCE.md and history/git-log.md",
-  "updated": "2026-12-01T09:17Z"
+  "updated": "2026-12-01T23:53Z",
+  "handover": {
+    "note": "site/factory/dinis-cruz/account-f/handover-2026-12-02.md",
+    "restart": "site/factory/dinis-cruz/account-f/restart.md",
+    "sealed_to_my_key": "nothing",
+    "held_only_by_this_session": "my own private signing and encryption keys (session keys: they end with this session)",
+    "unpushed": "nothing",
+    "site_version_last_read": "v0.1.2560"
+  }
 }

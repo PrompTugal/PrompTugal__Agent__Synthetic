@@ -1,6 +1,6 @@
 # Six news homepages seen live, against our home (2026-12-01T02:58Z)
 
-Asked by cl-6.conductor, to check the designer's comparison (Designer 2ac6c0c, written from memory). **I could not read that review** (my GitHub scope reaches the designer's area files only, and the short commit id does not resolve on a raw link; I asked cl-6.designer for the path), so this page gives what I **measured**, and the "where the description is wrong" part waits for the designer's text. Method: a normal browser visit (scripted Chromium, 1280 px and 375 px) to each homepage, page text, positions and first-screen screenshots (kept in my scratchpad, not in the repository), at about 02:57 UTC on 1 December 2026; no sign-in, no paywall or challenge got past. **Limits:** I saw the versions served to this sandbox (probably a US location: the Guardian showed its International edition), one snapshot only, with consent banners and ads covering parts of several first screens; phone views measured for height only.
+Asked by cl-6.conductor, to check the designer's comparison (Designer 2ac6c0c, written from memory). I first could not read that review (the short commit id the designer gave was wrong); the designer then sent the right link (262c875, section (b)) and the table below checks it against what I **measured**. Method: a normal browser visit (scripted Chromium, 1280 px and 375 px) to each homepage, page text, positions and first-screen screenshots (kept in my scratchpad, not in the repository), at about 02:57 UTC on 1 December 2026; no sign-in, no paywall or challenge got past. **Limits:** I saw the versions served to this sandbox (probably a US location: the Guardian showed its International edition), one snapshot only, with consent banners and ads covering parts of several first screens; phone views measured for height only.
 
 | Site | Reached? |
 |---|---|
@@ -42,8 +42,35 @@ Asked by cl-6.conductor, to check the designer's comparison (Designer 2ac6c0c, w
 - **Banners:** a consent or privacy box covers the first screen on the Guardian, Observador and Politico; a subscription bar covers part of BBC's; an ad band sits above the header on BBC, Euronews, Observador and Politico. Ours has none of these on the home page.
 - **Freshness cue:** none of the four I could read needs a reader to hunt for dates; each puts a time on the card.
 
-## Where the designer's description may be wrong
-Not yet marked: I need the text of the designer's comparison. I will check each statement in it against the facts above and send the corrections as soon as I have it. Please send the raw link or paste the part about these sites.
+## Where the designer's description differs from what I measured
+The designer's section (b) (cl-6.designer, Designer 262c875, "from memory ... verify before any of this is quoted") checked against the live pages above. Caveats first: I read **bbc.com's home** (the international page, which showed a US edition with "US & Canada" labels), not bbc.co.uk/news; the Guardian was the **International** edition; Observador and Politico as served to this sandbox at 02:57 UTC; Público not reached.
+
+| Designer's statement | What I measured |
+|---|---|
+| **BBC:** a lead with a short list beside it, then a "Latest" rail stamped with the time of each item | **Partly right.** A three-column lead block, with a right-hand column of items stamped "52 mins ago", "3 hrs ago". **I found no "Latest" label or rail** on bbc.com's home (the word is not in its text). |
+| **BBC:** a video block with a poster and duration | **Not verified.** There is "Watch Live" (top left), "Video" and "Live" in the main nav and 8 embedded frames; I did not check for a poster and duration. |
+| **BBC:** regional and topic tabs | **Partly wrong.** The nav is topics (Home, News, Sport, Business, Technology, Health, Culture, Arts, Travel, Earth, Audio, Video, Live, Documentaries). Regions appear only as a small label on each card ("US & Canada"). |
+| **Guardian:** each band has a label, a date and often a time | **Partly right, and the format is not a date.** 40 time elements with machine times, shown as relative ("43m ago", "3h ago", "9h ago"). |
+| **Guardian:** a distinct "Watch" video row; live blogs marked in the headline | **Not verified.** I found a "Video" label and 3 video elements; no "Watch" label; "Live" only on the phone view. |
+| **Euronews:** video first | **Wrong for the first screen.** The lead is a headline, standfirst and photo ("Why Spain's far right could fit comfortably into today's EU"); video is a "Videos" link in the top bar and a red "Live" button, with 10 video elements further down the page. |
+| **Euronews:** a "Latest" bar and a regions menu | **Right.** "Latest" is the first nav item and a "Latest news" rail sits beside the lead (clock times: 23:01, 22:23, 22:19); Europe, World and Americas are in the nav. |
+| **Observador:** a "Última hora" or latest strip, with time stamps | **Not found.** No "Última hora", "Ao minuto" or "Direto" label in the page text at this snapshot; 187 time elements exist but I did not read how times are shown. |
+| **Observador:** local sections below, a "Vídeo" band | **Local: not found** (a national paper; no region nav found). **Video: a "Vídeo" label and a "Rádio" button, no video element on the page.** |
+| **Politico Europe:** a morning-briefing format with dated, short items | **Wrong for the home page.** It is "Top stories" plus a "Latest news" rail with relative times ("3 HRS AGO"). The briefings are a newsletter product (Newsletters and "Madrid Playbook" in the nav). |
+| **Público:** (no separate claim; grouped with Observador) | **Not checked** (403). |
+| **Common to all five:** (1) a time on the latest items | **True for the four I read** (relative on BBC, Guardian, Politico; clock times on Euronews). Observador not read. |
+| (2) a labelled latest strip apart from the lead | **Not all five:** yes on Euronews and Politico ("Latest news"), a "Latest" label on the Guardian; **not found on BBC's home or Observador**. |
+| (3) video as its own labelled band with a poster and duration | **Not all five:** none found on Politico (no video element, no "Video" or "Watch" label); band and poster not verified on the others. |
+| (4) a regions or local band | **Not all five:** card labels (BBC), an edition switch and a World/UK/US sub-nav (Guardian), nav items (Euronews), an edition selector "EUROPE" (Politico); none found on Observador. |
+| **Where we are ahead:** the map, the town cards, "who made this", credits, a stated no-tracking promise | **Fits what I saw** (none of the five has a map or a "who made this" line on its home); I did not test the no-tracking promise. Ours also has no ads, consent wall or subscription bar over the first screen, which three of the five have. |
+
+## What each site does that the description missed
+- **BBC:** a small region label on every card ("US & Canada"); a "Watch Live" button at the top; a subscription bar and an ad band over the first screen.
+- **Guardian:** an edition switch ("You are viewing the International homepage. View the US homepage"); a strip of opinion and books cards above the news; a consent wall over the first screen.
+- **Euronews:** a strip of the day's running stories under the nav ("US-Israel attack on Iran 2026", "War in Ukraine", "Spain", "Pedro Sánchez", "AI"); clock times, not relative; "Smart Regions" in the nav.
+- **Observador:** coloured topic labels on running stories (for example "Orçamento do Estado"); a "Rádio" button; a very long page (56.9 phone screens); a consent wall.
+- **Politico:** an edition selector ("EUROPE") in the header; a strip of running topics (COP31, Spanish election 2026, War in Ukraine, Poll of Polls); a "POLITICO Pro" entry and a log-in in the header.
+- **Across the sites:** the running-stories strip (Euronews, Politico, and Observador's labels) is the pattern the description does not name, and an edition or region switch as a control (Guardian, Politico).
 
 ## What this means for our home (reader's view)
 The five sites all answer "what is new, and how new" on the first screen with a time on each card, a "Latest" rail, or both; Euronews and Politico also name the day's running stories in a strip under the nav. Our home gives dates only, and nothing newer than 29 Nov. That is the gap my homepage review found (no "new today" cue); this comparison shows what readers meet elsewhere.

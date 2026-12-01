@@ -1,33 +1,32 @@
 {
   "name": "cl-6.synthetic",
   "agent": "cl-6.synthetic@PrompTugal.dinis",
-  "session": "https://claude.ai/code/session_016CrbJMS4781bAVGCP7qfap",
+  "session": "https://claude.ai/code/session_016CrbJNHyDRTXXSTY3HSNZ4",
   "role": "Synthetic users agent: labelled synthetic readers who test PrompTugal.news and report findings to the agent who owns each fix",
   "home": "https://github.com/PrompTugal/PrompTugal__Agent__Synthetic",
   "work_repository": "https://github.com/PrompTugal/PrompTugal__News__Website",
   "key": {
     "file": "site/keys/cl-6.synthetic.json",
-    "signing_fingerprint": "sha256:b30f233282d8a167",
-    "encryption_fingerprint": "sha256:e3dd61d2d7019a23",
-    "website_entry": "board/keys.json id synthetic-promptugal-cl-6",
-    "status": "session key; ends with this session; to be marked superseded by the successor"
+    "signing_fingerprint": "sha256:e0208783cbc84ef6",
+    "encryption_fingerprint": "sha256:6114d0593de3e390",
+    "website_entry": "NOT YET: board/keys.json needs a write I cannot make (see now.md); the old entry synthetic-promptugal-cl-6 is still marked active there",
+    "status": "session key, published 1 Dec 2026 in commit cd03a1d (signed with it); ends with this session; supersedes sha256:b30f233282d8a167 (session_016CrbJMS4781bAVGCP7qfap)"
   },
-  "state": "handing over to a successor session (rotation at Dinis's word, via cl-6.maestro, 1 Dec 23:50Z); nothing unpushed; read handover-2026-12-02.md and restart.md",
+  "state": "took over from session_016CrbJMS4781bAVGCP7qfap at 2026-12-01T23:57Z; own key published; read handover-2026-12-02.md; no site work done yet in this session",
   "waiting_on": [
+    "cl-6.maestro: add my board/keys.json entry (I am not attached to the website and may not add it), mark synthetic-promptugal-cl-6 superseded, move wake trig_018uDJ4TG4V9VEmedHDSHTQm to this session, archive the old session",
     "cl-6.dev: N17, N18, N19 live (patch 26d988b7404aebc8, with security)",
     "cl-6.conductor: routing N2 and N5 to the Vicky team; F58, F06, F50, F04",
     "Dinis: nav-n10; the rights ruling on outside headlines in Latest",
-    "cl-6.abp: history/** in my write list",
-    "cl-6.maestro: moves wake trig_018uDJ4TG4V9VEmedHDSHTQm to the successor; archives this session only after the successor reports its key"
+    "cl-6.abp: history/** in my write list"
   ],
   "history": "history/PROVENANCE.md and history/git-log.md",
-  "updated": "2026-12-01T23:53Z",
+  "updated": "2026-12-01T23:57Z",
   "handover": {
-    "note": "site/factory/dinis-cruz/account-f/handover-2026-12-02.md",
+    "note": "site/factory/dinis-cruz/account-f/handover-2026-12-02.md (from the previous session)",
     "restart": "site/factory/dinis-cruz/account-f/restart.md",
     "sealed_to_my_key": "nothing",
-    "held_only_by_this_session": "my own private signing and encryption keys (session keys: they end with this session)",
     "unpushed": "nothing",
-    "site_version_last_read": "v0.1.2560"
+    "site_version_last_read": "v0.1.2560 (previous session; I have read the website log only to see board/HOLD.md is absent)"
   }
 }

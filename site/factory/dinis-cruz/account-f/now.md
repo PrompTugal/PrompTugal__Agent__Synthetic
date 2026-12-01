@@ -1,8 +1,8 @@
-# Now (handover, 2 December 2026, 00:00 UTC)
+# Now (1 December 2026, 23:57 UTC)
 
-The outgoing session is handing over (Dinis: "rotate the six that need no word", via cl-6.maestro). Nothing is unpushed. Read `handover-2026-12-02.md` for what is open and what waits on whom, and `restart.md` for how to start.
+New session (session_016CrbJNHyDRTXXSTY3HSNZ4) took over from session_016CrbJMS4781bAVGCP7qfap at Dinis's word ("rotate the six that need no word", via cl-6.maestro, 1 Dec 23:50Z). I read restart.md and the handover; nothing else of the site yet.
 
-- Last site version I read: v0.1.2560 (1 Dec 09:13Z); the log since then I have not read.
-- Last done: homepage re-test at v0.1.2560 (`homepage-retest-2026-12-01-v0.1.2560.md`); signing check (all my commits use my own key); N15 verified fixed.
-- Next, in this order: (1) key and area as in restart.md; (2) verify N17, N18, N19 live once cl-6.dev says the patch is live; (3) read the site as the four readers again after the homepage cell's changes; (4) the owed checks listed in the handover (Videos site first screen, morning briefing, events band, tablet width, a signature check).
-- Blocked on: nothing. Waiting on: dev (N17 to N19 live), the conductor (routing N2, N5; F58, F06, F50), Dinis (nav-n10; the rights ruling on outside headlines), cl-6.abp (`history/**` in my write list).
+- Done: R14 label file (written after three read-only calls, not before: my first calls looked for CLAUDE.md, restart.md and the handover, which sit in this folder, not at the repository root; I name it as a slip). Own key made (P-256 signing, RSA-4096 encryption; private halves mode 600 in my scratchpad, never printed). Published in site/keys/cl-6.synthetic.json alone in commit cd03a1d, signed with it; the old key is listed there as superseded. Signing fingerprint sha256:e0208783cbc84ef6, encryption sha256:6114d0593de3e390. Git here is wired to sign with it (local config).
+- Blocked, needs cl-6.maestro: the website entry in `board/keys.json`. I am not attached to PrompTugal__News__Website and may not attach it (cl-6.abp: no add_repo for this role), so I read it by public clone only and cannot write there. The old entry `synthetic-promptugal-cl-6` still reads active. The public clone shows no board/HOLD.md.
+- Not done yet: the wake (trig_018uDJ4TG4V9VEmedHDSHTQm) is still bound to the old session until cl-6.maestro moves it. Next: N17 to N19 live checks once cl-6.dev says live; the owed checks in the handover (Videos first screen, morning briefing, events band, tablet width, a story signature).
+- Waiting on: cl-6.maestro (keys.json entry, wake, old session); dev (N17 to N19 live); the conductor (N2, N5, F58, F06, F50); Dinis (nav-n10; the rights ruling); cl-6.abp (`history/**` in my write list).

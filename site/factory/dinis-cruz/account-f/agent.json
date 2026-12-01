@@ -11,10 +11,10 @@
     "encryption_fingerprint": "sha256:e3dd61d2d7019a23",
     "website_entry": "board/keys.json id synthetic-promptugal-cl-6"
   },
-  "state": "homepage comparison of five live news sites written (P\u00fablico blocked, not checked); waiting for the designer's text to mark where its description is wrong",
+  "state": "1 Dec wake: homepage re-tested at v0.1.2560 (freshness line, town chooser, running stories, Videos in sites bar verified); N17 to N20 sent; N15 verified fixed",
   "waiting_on": [
     "the conductor: nothing blocking; hooks kit (P8) is Dinis's, run report filed by hand (runs/cl-6.synthetic/)"
   ],
   "history": "history/PROVENANCE.md and history/git-log.md",
-  "updated": "2026-12-01T02:58Z"
+  "updated": "2026-12-01T09:17Z"
 }
